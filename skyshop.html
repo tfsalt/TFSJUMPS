@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkyShop | TFSJUMPS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="TFSJUMPS Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" data-ro="Acasă" data-en="Home">Acasă</a></li>
+                <li><a href="tandem.html" data-ro="Tandem" data-en="Tandem">Tandem</a></li>
+                <li><a href="cursuri.html" data-ro="Cursuri" data-en="Courses">Cursuri</a></li>
+                <li><a href="skyshop.html" class="active" data-ro="SkyShop" data-en="SkyShop">SkyShop</a></li>
+                <li><a href="dropzone.html" data-ro="Dropzone" data-en="Dropzone">Dropzone</a></li>
+                <li><a href="about.html" data-ro="Despre noi" data-en="About us">Despre noi</a></li>
+            </ul>
+
+            <a href="#catalog" class="nav-button"
+               data-ro="MAGAZIN" data-en="SHOP NOW">SHOP NOW</a>
+
+            <button class="language-toggle" id="language-toggle" type="button">
+                EN
+            </button>
+
+        </nav>
+    </header>
+
+    <main class="shop-page">
+
+        <!-- SHOP BANNER -->
+
+        <section class="shop-banner">
+            <div>
+                <p data-ro="MAGAZINUL OFICIAL TFSJUMPS"
+                   data-en="TFSJUMPS OFFICIAL STORE">
+                    TFSJUMPS OFFICIAL STORE
+                </p>
+
+                <h1>GEAR UP. <span>JUMP HIGH.</span></h1>
+
+                <p
+                    data-ro="Explorează echipamentele și accesoriile pentru parașutism."
+                    data-en="Explore skydiving equipment and accessories.">
+                    Explorează echipamentele și accesoriile pentru parașutism.
+                </p>
+            </div>
+        </section>
+
+        <!-- BREADCRUMB -->
+
+        <div class="shop-breadcrumb"
+             data-ro="ACASĂ / MAGAZIN / TOATE PRODUSELE"
+             data-en="HOME / SHOP / ALL PRODUCTS">
+            HOME / SHOP / ALL PRODUCTS
+        </div>
+
+        <!-- SHOP CATALOG -->
+
+        <section class="shop-layout" id="catalog">
+
+            <!-- SIDEBAR -->
+
+            <aside class="shop-sidebar">
+
+                <div class="sidebar-box">
+
+                    <h3 data-ro="CATEGORII" data-en="CATEGORIES">CATEGORIES</h3>
+
+                    <button class="category-button active" data-category="all"
+                            data-ro="Toate produsele" data-en="All Products">
+                        All Products
+                    </button>
+
+                    <!-- SKYDIVING EQUIPMENT -->
+
+                    <div class="category-group">
+
+                        <button class="category-button" data-category="equipment"
+                                data-ro="Echipament de parașutism"
+                                data-en="Skydiving Equipment">
+                            Skydiving Equipment
+                        </button>
+
+                        <div class="subcategory-list">
+
+                            <button class="subcategory-button" data-category="parachutes"
+                                    data-ro="Parașute" data-en="Parachutes">
+                                Parașute
+                            </button>
+
+                            <button class="subcategory-button" data-category="containers"
+                                    data-ro="Containere" data-en="Containers">
+                                Containere
+                            </button>
+
+                            <button class="subcategory-button" data-category="reserve"
+                                    data-ro="Sisteme de rezervă" data-en="Reserve Systems">
+                                Sisteme de rezervă
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <!-- JUMP SUITS -->
+
+                    <div class="category-group">
+
+                        <button class="category-button" data-category="jumpsuits"
+                                data-ro="Combinezoane" data-en="Jump Suits">
+                            Jump Suits
+                        </button>
+
+                        <div class="subcategory-list">
+
+                            <button class="subcategory-button" data-category="combinezoane"
+                                    data-ro="Combinezoane" data-en="Jumpsuits">
+                                Combinezoane
+                            </button>
+
+                            <button class="subcategory-button" data-category="bluze"
+                                    data-ro="Bluze termice" data-en="Thermal Tops">
+                                Bluze termice
+                            </button>
+
+                            <button class="subcategory-button" data-category="pantaloni"
+                                    data-ro="Pantaloni tehnici" data-en="Technical Pants">
+                                Pantaloni tehnici
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <!-- HELMETS -->
+
+                    <div class="category-group">
+
+                        <button class="category-button" data-category="helmets"
+                                data-ro="Căști" data-en="Helmets">
+                            Helmets
+                        </button>
+
+                        <div class="subcategory-list">
+
+                            <button class="subcategory-button" data-category="fullface"
+                                    data-ro="Full Face" data-en="Full Face">
+                                Full Face
+                            </button>
+
+                            <button class="subcategory-button" data-category="openface"
+                                    data-ro="Open Face" data-en="Open Face">
+                                Open Face
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <!-- ALTIMETERS -->
+
+                    <div class="category-group">
+
+                        <button class="category-button" data-category="altimeters"
+                                data-ro="Altimetre" data-en="Altimeters">
+                            Altimeters
+                        </button>
+
+                        <div class="subcategory-list">
+
+                            <button class="subcategory-button" data-category="digital"
+                                    data-ro="Digitale" data-en="Digital">
+                                Digitale
+                            </button>
+
+                            <button class="subcategory-button" data-category="analog"
+                                    data-ro="Analogice" data-en="Analog">
+                                Analogice
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <!-- ACCESSORIES -->
+
+                    <div class="category-group">
+
+                        <button class="category-button" data-category="accessories"
+                                data-ro="Accesorii" data-en="Accessories">
+                            Accessories
+                        </button>
+
+                        <div class="subcategory-list">
+
+                            <button class="subcategory-button" data-category="gloves"
+                                    data-ro="Mănuși" data-en="Gloves">
+                                Mănuși
+                            </button>
+
+                            <button class="subcategory-button" data-category="goggles"
+                                    data-ro="Ochelari" data-en="Goggles">
+                                Ochelari
+                            </button>
+
+                            <button class="subcategory-button" data-category="bags"
+                                    data-ro="Genți" data-en="Bags">
+                                Genți
+                            </button>
+
+                            <button class="subcategory-button" data-category="logbooks"
+                                    data-ro="Jurnale de salt" data-en="Logbooks">
+                                Logbook-uri
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <!-- STREETWEAR -->
+
+                    <div class="category-group">
+
+                        <button class="category-button" data-category="streetwear"
+                                data-ro="Îmbrăcăminte casual" data-en="Streetwear">
+                            Streetwear
+                        </button>
+
+                        <div class="subcategory-list">
+
+                            <button class="subcategory-button" data-category="shirts"
+                                    data-ro="Tricouri" data-en="T-Shirts">
+                                Tricouri
+                            </button>
+
+                            <button class="subcategory-button" data-category="hoodies"
+                                    data-ro="Hanorace" data-en="Hoodies">
+                                Hanorace
+                            </button>
+
+                            <button class="subcategory-button" data-category="caps"
+                                    data-ro="Șepci" data-en="Caps">
+                                Șepci
+                            </button>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- SORT -->
+
+                <div class="sidebar-box">
+
+                    <h3 data-ro="SORTARE" data-en="SORT BY">SORT BY</h3>
+
+                    <select id="sort-products">
+                        <option value="featured"
+                                data-ro="Recomandate" data-en="Featured">
+                            Featured
+                        </option>
+
+                        <option value="low"
+                                data-ro="Preț: crescător" data-en="Price: Low to High">
+                            Price: Low to High
+                        </option>
+
+                        <option value="high"
+                                data-ro="Preț: descrescător" data-en="Price: High to Low">
+                            Price: High to Low
+                        </option>
+
+                        <option value="name"
+                                data-ro="Nume: A-Z" data-en="Name: A to Z">
+                            Name: A to Z
+                        </option>
+                    </select>
+
+                </div>
+
+                <!-- PRICE FILTER -->
+
+                <div class="sidebar-box">
+
+                    <h3 data-ro="INTERVAL DE PREȚ" data-en="PRICE RANGE">
+                        PRICE RANGE
+                    </h3>
+
+                    <p class="filter-description"
+                       data-ro="Selectează categoria și descoperă produsele."
+                       data-en="Select a category and explore the products.">
+                        Selectează categoria și descoperă produsele.
+                    </p>
+
+                    <label for="max-price"
+                           data-ro="Preț maxim (LEI)"
+                           data-en="Maximum price (LEI)">
+                        Preț maxim (LEI)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="max-price"
+                        placeholder="Ex: 1000"
+                        data-ro-placeholder="Ex: 1000"
+                        data-en-placeholder="e.g. 1000"
+                        min="0"
+                    >
+
+                </div>
+
+            </aside>
+
+            <!-- PRODUCT AREA -->
+
+            <div class="shop-content">
+
+                <div class="shop-toolbar">
+
+                    <div>
+                        <p class="shop-small-title"
+                           data-ro="COLECȚIA TFSJUMPS"
+                           data-en="TFSJUMPS COLLECTION">
+                            TFSJUMPS COLLECTION
+                        </p>
+
+                        <h2 id="category-title"
+                            data-ro="TOATE PRODUSELE"
+                            data-en="ALL PRODUCTS">
+                            ALL PRODUCTS
+                        </h2>
+
+                        <p id="product-count">
+                            Produse disponibile în catalog
+                        </p>
+                    </div>
+
+                    <div class="shop-search">
+                        <input
+                            type="search"
+                            id="product-search"
+                            placeholder="Caută produse..."
+                            data-ro-placeholder="Caută produse..."
+                            data-en-placeholder="Search products..."
+                        >
+                    </div>
+
+                </div>
+
+                <!-- PRODUCTS GRID -->
+
+                <div class="product-grid" id="product-grid"></div>
+
+                <p class="shop-disclaimer"
+                   data-ro="Produsele și prețurile sunt demonstrative, create în scopul proiectului."
+                   data-en="Products and prices are for demonstration purposes and were created for this project.">
+                    Produsele și prețurile sunt demonstrative,
+                    create în scopul proiectului.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>© 2026 TFSJUMPS – SKYSHOP & DROPZONE</p>
+        <p data-ro="SIMTE LIBERTATEA. TRĂIEȘTE ADRENALINA."
+           data-en="FEEL THE FREEDOM. LIVE THE ADRENALINE.">
+            FEEL THE FREEDOM. LIVE THE ADRENALINE.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
